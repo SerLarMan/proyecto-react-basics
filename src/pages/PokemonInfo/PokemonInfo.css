@@ -1,0 +1,71 @@
+.info-container {
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  text-decoration: none;
+  color: #0073e6;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.info-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.info-image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.info-name {
+  margin-top: 1rem;
+  font-size: 2rem;
+  text-transform: capitalize;
+}
+
+.info-details {
+  margin: 1rem 0;
+  font-size: 1rem;
+  color: #444;
+}
+
+.info-stats {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.info-stats h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-stats ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-stats li {
+  margin-bottom: 0.3rem;
+}
+
+.loading-text,
+.error-text {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
